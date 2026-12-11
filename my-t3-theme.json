@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "id": "my-t3-theme",
+  "name": "My T3 Theme",
+  "appearance": "dark",
+  "colors": {
+    "codeBackground": "#0c112b",
+    "codeForeground": "#29cc6a"
+  },
+  "variants": {
+    "light": {
+      "codeBackground": "#0c112b",
+      "codeForeground": "#29cc6a"
+    }
+  },
+  "css": "/* Enlarge shared controls that would otherwise fall below 24 CSS pixels. */\n:is(\n  [data-slot=\"button\"],\n  [data-slot=\"sidebar-menu-button\"],\n  [data-slot=\"menu-trigger\"],\n  [data-slot=\"menu-item\"],\n  [data-slot=\"menu-checkbox-item\"],\n  [data-slot=\"menu-radio-item\"],\n  [data-slot=\"menu-sub-trigger\"],\n  [data-slot=\"select-trigger\"],\n  [data-slot=\"select-item\"],\n  [data-slot=\"toggle\"]\n) {\n  min-inline-size: 24px;\n  min-block-size: 24px;\n}\n\n/* Signal's green-lit surface, in either appearance. */\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock {\n  background: radial-gradient(ellipse at top left, rgba(40, 200, 100, 0.09), transparent 75%), #0c112b;\n  border-color: #245948;\n  color: #29cc6a;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header,\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header :is(button, [role=\"button\"]) {\n  color: #85d7a5;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header :is(button, [role=\"button\"]):hover {\n  background-color: #1c3440;\n  color: #bcf5d2;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) :not(pre) > code:not(.hljs):not(.shiki):not(.chat-markdown-codeblock *) {\n  background: #0c112b;\n  border-color: #245948;\n  color: #29cc6a;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] .chat-markdown.user-message-markdown .chat-markdown-codeblock[data-language] {\n  --contrast-foreground: #29cc6a;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  :is(.chat-markdown-codeblock, pre, code)::selection,\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  :is(.chat-markdown-codeblock, pre, code) *::selection {\n  background-color: #66ffa9;\n  color: #030605;\n}\n",
+  "syntax": {
+    "dark": {
+      "foreground": {
+        "color": "#29cc6a"
+      },
+      "comment": {
+        "color": "#449763",
+        "font_style": "italic"
+      },
+      "comment.doc": {
+        "color": "#449763",
+        "font_style": "italic"
+      },
+      "operator": {
+        "color": "#3b9e61"
+      },
+      "punctuation": {
+        "color": "#3b9e61"
+      },
+      "punctuation.delimiter": {
+        "color": "#3b9e61"
+      },
+      "punctuation.special": {
+        "color": "#3b9e61"
+      },
+      "function": {
+        "color": "#5b8dff"
+      },
+      "function.method": {
+        "color": "#5b8dff"
+      },
+      "function.builtin": {
+        "color": "#5b8dff"
+      },
+      "punctuation.bracket": {
+        "color": "#5b8dff"
+      },
+      "keyword": {
+        "color": "#5b8dff"
+      },
+      "keyword.import": {
+        "color": "#5b8dff"
+      },
+      "storage": {
+        "color": "#5b8dff"
+      },
+      "keyword.control": {
+        "color": "#44d47a"
+      },
+      "keyword.conditional": {
+        "color": "#44d47a"
+      },
+      "keyword.repeat": {
+        "color": "#44d47a"
+      },
+      "keyword.return": {
+        "color": "#44d47a"
+      },
+      "operator.assignment": {
+        "color": "#ff9944"
+      },
+      "attribute": {
+        "color": "#ff9944"
+      },
+      "variable": {
+        "color": "#ff6644"
+      },
+      "variable.parameter": {
+        "color": "#ff6644"
+      },
+      "variable.special": {
+        "color": "#ff6644"
+      },
+      "property": {
+        "color": "#ff6a9a"
+      },
+      "type": {
+        "color": "#9687ff"
+      },
+      "type.builtin": {
+        "color": "#9687ff"
+      },
+      "constructor": {
+        "color": "#9687ff"
+      },
+      "constant": {
+        "color": "#7799ff"
+      },
+      "constant.builtin": {
+        "color": "#7799ff"
+      },
+      "boolean": {
+        "color": "#7799ff"
+      },
+      "decorator": {
+        "color": "#7799ff"
+      },
+      "string": {
+        "color": "#aaff44"
+      },
+      "string.special": {
+        "color": "#aaff44"
+      },
+      "number": {
+        "color": "#ffcc44"
+      },
+      "tag": {
+        "color": "#ff5c8a"
+      },
+      "string.escape": {
+        "color": "#5e9aff"
+      }
+    },
+    "light": {
+      "foreground": {
+        "color": "#29cc6a"
+      },
+      "comment": {
+        "color": "#449763",
+        "font_style": "italic"
+      },
+      "comment.doc": {
+        "color": "#449763",
+        "font_style": "italic"
+      },
+      "operator": {
+        "color": "#3b9e61"
+      },
+      "punctuation": {
+        "color": "#3b9e61"
+      },
+      "punctuation.delimiter": {
+        "color": "#3b9e61"
+      },
+      "punctuation.special": {
+        "color": "#3b9e61"
+      },
+      "function": {
+        "color": "#5b8dff"
+      },
+      "function.method": {
+        "color": "#5b8dff"
+      },
+      "function.builtin": {
+        "color": "#5b8dff"
+      },
+      "punctuation.bracket": {
+        "color": "#5b8dff"
+      },
+      "keyword": {
+        "color": "#5b8dff"
+      },
+      "keyword.import": {
+        "color": "#5b8dff"
+      },
+      "storage": {
+        "color": "#5b8dff"
+      },
+      "keyword.control": {
+        "color": "#44d47a"
+      },
+      "keyword.conditional": {
+        "color": "#44d47a"
+      },
+      "keyword.repeat": {
+        "color": "#44d47a"
+      },
+      "keyword.return": {
+        "color": "#44d47a"
+      },
+      "operator.assignment": {
+        "color": "#ff9944"
+      },
+      "attribute": {
+        "color": "#ff9944"
+      },
+      "variable": {
+        "color": "#ff6644"
+      },
+      "variable.parameter": {
+        "color": "#ff6644"
+      },
+      "variable.special": {
+        "color": "#ff6644"
+      },
+      "property": {
+        "color": "#ff6a9a"
+      },
+      "type": {
+        "color": "#9687ff"
+      },
+      "type.builtin": {
+        "color": "#9687ff"
+      },
+      "constructor": {
+        "color": "#9687ff"
+      },
+      "constant": {
+        "color": "#7799ff"
+      },
+      "constant.builtin": {
+        "color": "#7799ff"
+      },
+      "boolean": {
+        "color": "#7799ff"
+      },
+      "decorator": {
+        "color": "#7799ff"
+      },
+      "string": {
+        "color": "#aaff44"
+      },
+      "string.special": {
+        "color": "#aaff44"
+      },
+      "number": {
+        "color": "#ffcc44"
+      },
+      "tag": {
+        "color": "#ff5c8a"
+      },
+      "string.escape": {
+        "color": "#5e9aff"
+      }
+    }
+  }
+}
