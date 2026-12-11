@@ -7,7 +7,7 @@ Import [my-t3-theme.json](my-t3-theme.json) in **Settings → Appearance → Cre
 Thread cards are configured in **Settings → Appearance → Sidebar thread rows**. Keep **Project icon** in the top row, move **Thread title** beside it, and move **Project name** and **Provider** to **Hidden**.
 
 ## Code and terminal
-Code-block language icons inherit Signal green. The block-level wrap button is hidden and T3 follows its configured wrap preference. The terminal surface, text, cursor, and selection use Tabby’s hyper-bloody palette in both appearances. My T3 Frontend also reads the theme’s 16 ANSI colors and renders side-panel source and diffs in dark mode.
+Code-block language icons inherit Signal green. The block-level wrap button is hidden and T3 follows its configured wrap preference. The terminal surface, text, cursor, and selection use Tabby’s hyper-bloody palette in both appearances. Side-panel source and diffs use the dark code colors through the theme. My T3 Frontend reads the theme’s 16 ANSI colors.
 
 ## Maintenance
 The JSON is the importable source. Keep both syntax variants in sync and verify changes in light and dark mode with an inline snippet, a plain fence, a highlighted fence, a diff, and the code-block toolbar. Check target sizes and clipping on compact controls after T3 updates. See [AGENTS.md](AGENTS.md) for Project Workflows.
