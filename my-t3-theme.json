@@ -59,12 +59,12 @@
     "sidebarRowActive": "oklch(0.85335 0.03597 165.158)",
     "sidebarRowSelected": "oklch(0.836654 0.040284 165.149)",
     "sidebarBorder": "oklch(0.860274 0.010287 168.339)",
-    "terminalBackground": "oklch(0.972369 0.005497 157.15)",
-    "terminalForeground": "oklch(0.222003 0.03479 328.979)",
-    "terminalCursor": "oklch(0.523295 0.112292 158.089)",
-    "terminalSelection": "oklch(0.891377 0.026164 164.929)",
-    "terminalScrollbar": "oklch(0.824752 0.001392 294.641)",
-    "terminalScrollbarHover": "oklch(0.755495 0.004415 318.776)"
+    "terminalBackground": "#1E1F29",
+    "terminalForeground": "#AAAAAA",
+    "terminalCursor": "#DD2476",
+    "terminalSelection": "#57203f",
+    "terminalScrollbar": "#454653",
+    "terminalScrollbarHover": "#626371"
   },
   "variants": {
     "dark": {
@@ -123,15 +123,15 @@
       "sidebarRowActive": "#383d4c",
       "sidebarRowSelected": "#383d4c",
       "sidebarBorder": "#3b4150",
-      "terminalBackground": "#0c112b",
-      "terminalForeground": "#a3c4ae",
-      "terminalCursor": "#a0c4ac",
-      "terminalSelection": "#344743",
-      "terminalScrollbar": "#42495a",
-      "terminalScrollbarHover": "#596174"
+      "terminalBackground": "#1E1F29",
+      "terminalForeground": "#AAAAAA",
+      "terminalCursor": "#DD2476",
+      "terminalSelection": "#57203f",
+      "terminalScrollbar": "#454653",
+      "terminalScrollbarHover": "#626371"
     }
   },
-  "css": "/* Enlarge shared controls that would otherwise fall below 24 CSS pixels. */\n:is(\n  [data-slot=\"button\"],\n  [data-slot=\"sidebar-menu-button\"],\n  [data-slot=\"menu-trigger\"],\n  [data-slot=\"menu-item\"],\n  [data-slot=\"menu-checkbox-item\"],\n  [data-slot=\"menu-radio-item\"],\n  [data-slot=\"menu-sub-trigger\"],\n  [data-slot=\"select-trigger\"],\n  [data-slot=\"select-item\"],\n  [data-slot=\"toggle\"]\n) {\n  min-inline-size: 24px;\n  min-block-size: 24px;\n}\n\n/* Signal's green-lit surface, in either appearance. */\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock {\n  background:\n    radial-gradient(circle at 20% 15%, rgba(40, 200, 100, 0.18), transparent 24rem),\n    radial-gradient(ellipse at center, transparent 54%, rgba(0, 0, 0, 0.20)),\n    repeating-linear-gradient(to bottom, rgba(50, 220, 110, 0.035) 0 1px, transparent 1px 4px),\n    #0c112b;\n  box-shadow: inset 0 0 2.75rem rgba(30, 180, 80, 0.11);\n  border-color: rgba(102, 255, 169, 0.32);\n  color: #29cc6a;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header,\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header :is(button, [role=\"button\"]) {\n  color: #85d7a5;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header :is(button, [role=\"button\"]):hover {\n  background-color: #1c3440;\n  color: #bcf5d2;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) :not(pre) > code:not(.hljs):not(.shiki):not(.chat-markdown-codeblock *) {\n  background: repeating-linear-gradient(to bottom, rgba(50, 220, 110, 0.06) 0 1px, transparent 1px 4px), #0c112b;\n  box-shadow: inset 0 0 0.65rem rgba(30, 180, 80, 0.11);\n  border-color: #245948;\n  color: #29cc6a;\n}\n\n/* T3 sets a separate important foreground on plain fences in both chat and the composer. */\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  .chat-markdown-codeblock:is([data-language=\"text\" i], [data-language=\"txt\" i], [data-language=\"plain\" i], [data-language=\"plaintext\" i])\n  :is(pre, pre *) {\n  color: #29cc6a !important;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  :is(.chat-markdown-codeblock, pre, code)::selection,\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  :is(.chat-markdown-codeblock, pre, code) *::selection {\n  background-color: #66ffa9;\n  color: #030605;\n}\n",
+  "css": "/* Enlarge shared controls that would otherwise fall below 24 CSS pixels. */\n:is(\n  [data-slot=\"button\"],\n  [data-slot=\"sidebar-menu-button\"],\n  [data-slot=\"menu-trigger\"],\n  [data-slot=\"menu-item\"],\n  [data-slot=\"menu-checkbox-item\"],\n  [data-slot=\"menu-radio-item\"],\n  [data-slot=\"menu-sub-trigger\"],\n  [data-slot=\"select-trigger\"],\n  [data-slot=\"select-item\"],\n  [data-slot=\"toggle\"]\n) {\n  min-inline-size: 24px;\n  min-block-size: 24px;\n}\n\n/* Signal's green-lit surface, in either appearance. */\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock {\n  background:\n    radial-gradient(circle at 20% 15%, rgba(40, 200, 100, 0.18), transparent 24rem),\n    radial-gradient(ellipse at center, transparent 54%, rgba(0, 0, 0, 0.20)),\n    repeating-linear-gradient(to bottom, rgba(50, 220, 110, 0.035) 0 1px, transparent 1px 4px),\n    #0c112b;\n  box-shadow: inset 0 0 2.75rem rgba(30, 180, 80, 0.11);\n  border-color: rgba(102, 255, 169, 0.32);\n  color: #29cc6a;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header,\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header :is(button, [role=\"button\"]) {\n  color: #85d7a5;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) .chat-markdown-codeblock-header :is(button, [role=\"button\"]):hover {\n  background-color: #1c3440;\n  color: #bcf5d2;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap) :not(pre) > code:not(.hljs):not(.shiki):not(.chat-markdown-codeblock *) {\n  background: repeating-linear-gradient(to bottom, rgba(50, 220, 110, 0.06) 0 1px, transparent 1px 4px), #0c112b;\n  box-shadow: inset 0 0 0.65rem rgba(30, 180, 80, 0.11);\n  border-color: #245948;\n  color: #29cc6a;\n}\n\n/* T3 sets a separate important foreground on plain fences in both chat and the composer. */\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  .chat-markdown-codeblock:is([data-language=\"text\" i], [data-language=\"txt\" i], [data-language=\"plain\" i], [data-language=\"plaintext\" i])\n  :is(pre, pre *) {\n  color: #29cc6a !important;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  :is(.chat-markdown-codeblock, pre, code)::selection,\nhtml[data-theme-id=\"my-t3-theme\"] :is(.chat-markdown, .composer-tiptap)\n  :is(.chat-markdown-codeblock, pre, code) *::selection {\n  background-color: #66ffa9;\n  color: #030605;\n}\n\n/* Hide the wrap toggle while retaining the app's configured wrap behavior. */\n.chat-markdown-codeblock-header button:has(svg.lucide-text-wrap) {\n  display: none;\n}\n\n.chat-markdown-codeblock-header svg[data-pierre-icon] {\n  color: #29cc6a !important;\n}\n\n/* Tabby hyper-bloody ANSI colors, read by My T3 Frontend. */\nhtml[data-theme-id=\"my-t3-theme\"] {\n  --my-t3-terminal-ansi-0: #1E1F29;\n  --my-t3-terminal-ansi-1: #FF512F;\n  --my-t3-terminal-ansi-2: #B2FFA9;\n  --my-t3-terminal-ansi-3: #FFFD82;\n  --my-t3-terminal-ansi-4: #3185FC;\n  --my-t3-terminal-ansi-5: #DD2476;\n  --my-t3-terminal-ansi-6: #66D7D1;\n  --my-t3-terminal-ansi-7: #F2EFEA;\n  --my-t3-terminal-ansi-8: #555753;\n  --my-t3-terminal-ansi-9: #FF512F;\n  --my-t3-terminal-ansi-10: #B2FFA9;\n  --my-t3-terminal-ansi-11: #FFFD82;\n  --my-t3-terminal-ansi-12: #3185FC;\n  --my-t3-terminal-ansi-13: #DD2476;\n  --my-t3-terminal-ansi-14: #66D7D1;\n  --my-t3-terminal-ansi-15: #F2EFEA;\n}\n\nhtml[data-theme-id=\"my-t3-theme\"] [data-thread-terminal-drawer] {\n  --terminal-selection-background: rgba(221, 36, 118, 0.3);\n}\n",
   "syntax": {
     "dark": {
       "foreground": {
